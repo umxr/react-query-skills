@@ -1,11 +1,13 @@
 # React Query Skills
 
+> **Note**: This is a community-maintained skill. If/when the TanStack team releases an official skill, we recommend switching to theirs for the most up-to-date and authoritative guidance.
+
 Agent skills for TanStack Query (React Query) best practices, based on [TkDodo's authoritative blog posts](https://tkdodo.eu/blog).
 
 ## Installation
 
 ```bash
-npx skills add your-username/react-query-skills
+npx skills add umxr/react-query-skills
 ```
 
 ## What's Included
